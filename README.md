@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # Ember
 
 Ember is a small animated desktop companion for Linux, with a pixel-art
