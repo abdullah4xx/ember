@@ -43,8 +43,8 @@ install -Dm644 packaging/ember.svg "$HOME/.local/share/icons/hicolor/scalable/ap
 
 تفاصيل السلوك في [README الإنجليزي](README.md).
 
-</div>
-
 ## الترخيص
 
 هذا المشروع تحت [رخصة MIT](LICENSE).
+
+</div>
