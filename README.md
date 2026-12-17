@@ -126,3 +126,7 @@ reviewed or deleted from the Memory settings page.
 ```bash
 pytest
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
